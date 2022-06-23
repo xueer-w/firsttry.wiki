@@ -1,1 +1,1 @@
-![图片](code/1.png)
+![图片](https://github.com/xueer-w/firsttry/1.png)
